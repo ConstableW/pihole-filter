@@ -1,4 +1,4 @@
-# pihole-filter / tiktok / Stand 2026-11-11 / 545 Eintraege (545 Wildcard, 0 exakt)
+# pihole-filter / tiktok / Stand 2026-12-05 / 547 Eintraege (547 Wildcard, 0 exakt)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok-onlydomains.txt (GPL-3.0)
 # Basis von HaGeZi, angepasst von ConstableW
 # Lizenz: GPL-3.0, siehe LICENSE und NOTICE.md im Repository
@@ -40,6 +40,7 @@
 ||ads-frontier.tiktok.com^
 ||ads-ie.tiktokw.eu^
 ||ads-ru.tiktok.com^
+||ads-service.tiktok.com^
 ||ads-sg.business-tiktok.com^
 ||ads-sg.tiktok.com^
 ||ads-ttp2.tiktokw.eu^
@@ -143,6 +144,7 @@
 ||location-i18n.tiktokv.com^
 ||location-ie.tiktokv.eu^
 ||location-sg.tiktokv.com^
+||location-ttp2.tiktokv.eu^
 ||location-ttp2.tiktokv.us^
 ||location-ttp2.tiktokw.eu^
 ||location-ttp2.tiktokw.us^
@@ -231,7 +233,6 @@
 ||log22-applog-useast1a.tiktokv.com^
 ||log22-applog-useast2a.tiktokv.com^
 ||log22-normal-alisg.tiktokv.com^
-||log22-normal-alisg.tiktokv.com.kp45.ru^
 ||log22-normal-useast1a.tiktokv.com^
 ||log22-normal-useast2a.tiktokv.com^
 ||log22-normal-zr-alisg.tiktokv.com^
@@ -265,6 +266,7 @@
 ||log32-normal-zr.tiktokv.com^
 ||log32-normal.capcutapi.com^
 ||log32-normal.tiktokv.com^
+||log53-normal-c-useast1a.tiktokv.com^
 ||log58-normal-alisg.tiktokv.com^
 ||log58-normal-c-alisg.tiktokv.com^
 ||log58-normal-c-useast1a.tiktokv.com^
@@ -272,6 +274,8 @@
 ||log58-normal-useast2a.tiktokv.com^
 ||log58-normal-ycru.tiktokv.com^
 ||log58-normal.tiktokv.com^
+||log61-normal-c-alisg.tiktokv.com^
+||log61-normal-c-useast1a.tiktokv.com^
 ||log77-normal-c-alisg.tiktokv.com^
 ||log77-normal-c-useast1a.tiktokv.com^
 ||log9-normal-c-useast1a.tiktokv.com^
@@ -389,7 +393,6 @@
 ||rtlog16-applog-useast2a.tiktokv.com^
 ||rtlog16-applog-useast5.us.tiktokv.com^
 ||rtlog16-normal-alisg.tiktokv.com^
-||rtlog16-normal-alisg.tiktokv.com.kp45.ru^
 ||rtlog16-normal-ie.tiktokv.eu^
 ||rtlog16-normal-ind.tiktokv.com^
 ||rtlog16-normal-no1a.tiktokv.eu^
@@ -399,6 +402,7 @@
 ||rtlog16-normal-useast8.tiktokv.us^
 ||rtlog16-normal-useast8.us.tiktokv.com^
 ||rtlog16-normal-useastred.tiktokv.eu^
+||rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de^
 ||rtlog16-normal-zr-alisg.tiktokv.com^
 ||rtlog16-normal-zr-useast1a.tiktokv.com^
 ||rtlog16-normal-zr.tiktokv.com^
@@ -406,6 +410,7 @@
 ||rtlog16-platform-useast5.us.tiktokv.com^
 ||rtlog16-tmp-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-alisg.tiktokv.com^
+||rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||rtlog17-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-useast2a.tiktokv.com^
 ||rtlog17-normal.tiktokv.com^
@@ -426,7 +431,6 @@
 ||rtlog22-applog-useast1a.tiktokv.com^
 ||rtlog22-applog-useast2a.tiktokv.com^
 ||rtlog22-normal-alisg.tiktokv.com^
-||rtlog22-normal-alisg.tiktokv.com.kp45.ru^
 ||rtlog22-normal-useast1a.tiktokv.com^
 ||rtlog22-normal-useast2a.tiktokv.com^
 ||rtlog22-normal-zr-alisg.tiktokv.com^
@@ -516,8 +520,6 @@
 ||ug-sg.capcutapi.com^
 ||ug-va.capcutapi.com^
 ||ug.snssdk.com^
-||url4077.ads-service.tiktok.com^
-||url7108.ads-service.tiktok.com^
 ||v16-ad.byteoversea.com^
 ||vaali-mcs-useast1a.byteoversea.com^
 ||vaali-mcs-useast2a.byteoversea.com^
