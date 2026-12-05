@@ -1,6 +1,8 @@
-# pihole-filter / allow / dienste / Stand 2026-12-05 / 23 Domains
+# pihole-filter / allow / dienste / Stand 2026-12-05 / 26 Domains
 # Freigaben gegen Fehlblockaden (Allowlist, exakte Domains). Zusammengestellt von ConstableW
 # Lizenz: GPL-3.0, siehe LICENSE und NOTICE.md im Repository
+adeventtracker.spotify.com
+aet.spotify.com
 api.eu-west-1.aiv-delivery.net
 api.miwifi.com
 app.link
@@ -20,6 +22,7 @@ miwifi.com
 open.spotify.com
 pixel-static.spotify.com
 pixel.spotify.com
+pixels.spotify.com
 torproject.net
 torproject.org
 web.push.apple.com

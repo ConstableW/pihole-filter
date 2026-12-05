@@ -1,4 +1,4 @@
-# pihole-filter / werbung / Stand 2026-12-05 / 387938 Eintraege (357795 Wildcard, 30143 exakt)
+# pihole-filter / werbung / Stand 2026-12-05 / 387935 Eintraege (357792 Wildcard, 30143 exakt)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt (GPL-3.0)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads-onlydomains.txt (GPL-3.0)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/blocklist-referral-onlydomains.txt (GPL-3.0)
@@ -22817,7 +22817,6 @@ adevarul-ro.online
 ||adevarul-ro.pro^
 adevarul-stiri.top
 ||adevents.msn.com^
-||adeventtracker.spotify.com^
 ||adeventtrackermonitoring.spotify.com^
 ||adevppl.com^
 adevvarul-news.top
@@ -30294,7 +30293,6 @@ aesthetist.org
 ||aestimowealth.com^
 ||aestivator.com^
 ||aeswz.com^
-||aet.spotify.com^
 ||aeternainvest.net^
 ||aeterniapatrimoine.com^
 ||aeth.app^
@@ -246405,7 +246403,6 @@ pixelfy.me
 ||pixels.livingsocial.com^
 ||pixels.mparticle.com^
 ||pixels.pasilobus.com^
-||pixels.spotify.com^
 ||pixels.tapas.io^
 ||pixels.whatsmyip.org^
 ||pixels.zalify.com^
