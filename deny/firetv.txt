@@ -1,4 +1,4 @@
-# pihole-filter / firetv / Stand 2026-12-05 / 284 Eintraege (0 Wildcard, 284 exakt)
+# pihole-filter / firetv / Stand 2026-12-05 / 282 Eintraege (0 Wildcard, 282 exakt)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt (GPL-3.0)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon-onlydomains.txt (GPL-3.0)
 # Basis von HaGeZi, erweitert und angepasst von ConstableW
@@ -16,7 +16,6 @@ ae.mmstat.com
 aes.eu-central.3px.axp.amazon-adsystem.com
 aes.eu-west.ono.axp.amazon-adsystem.com
 ams.king.com
-analytics.adjust.com
 api-abtest-cdn.learnings.ai
 api-eu.cleverpush.com
 api.aurogon.intl.miui.com
@@ -76,7 +75,6 @@ collect.quickcep.com
 collect.rtb.events
 conf.config-security.com
 config.aps.amazon-adsystem.com
-consent.adjust.com
 consents.pandect.es
 counter.pushauction.com
 counter.yadro.ru

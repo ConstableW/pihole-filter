@@ -1,4 +1,4 @@
-# pihole-filter / werbung / Stand 2026-12-05 / 387933 Eintraege (357790 Wildcard, 30143 exakt)
+# pihole-filter / werbung / Stand 2026-12-05 / 387918 Eintraege (357776 Wildcard, 30142 exakt)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt (GPL-3.0)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads-onlydomains.txt (GPL-3.0)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/blocklist-referral-onlydomains.txt (GPL-3.0)
@@ -23265,7 +23265,6 @@ adipex.t-amo.net
 ||adiyamancamkornis.com.tr^
 ||adiypfoh.shop^
 ||adizio.com^
-||adj.st^
 ||adjacenthairshag.com^
 ||adjal.com^
 ||adjarabet.com^
@@ -23291,7 +23290,6 @@ adjmps.com
 ||adjuka.com^
 ||adjungle.com^
 ||adjust-net.jp^
-adjust.com
 ||adjust.live^
 adjust.net.in
 adjust.world
@@ -39796,8 +39794,6 @@ analytics.112.2o7.net
 ||analytics.adfreetime.com^
 ||analytics.adjust-digital.com^
 ||analytics.adjust.cn^
-||analytics.adjust.com^
-||analytics.adjust.io^
 ||analytics.adjust.net.in^
 ||analytics.adjust.world^
 ||analytics.adk.de^
@@ -41952,7 +41948,6 @@ analytics.esporteinterativo.com.br
 ||analytics.eu-carexpert.de^
 ||analytics.eu-central-1.eu.mdxprod.io^
 ||analytics.eu-west-2.greenorbitcloud.com^
-||analytics.eu.adjust.com^
 ||analytics.eu.car-cutter.com^
 ||analytics.eu.ecoonline.net^
 ||analytics.eu.kaltura.com^
@@ -46665,7 +46660,6 @@ analytics.tout.com
 ||analytics.tpdads.com^
 ||analytics.tper.it^
 ||analytics.tpexpress.co.uk^
-||analytics.tr.adjust.com^
 ||analytics.trackad.ai^
 ||analytics.trackdayfinder.co.uk^
 ||analytics.trackingb2b.com^
@@ -46877,7 +46871,6 @@ analytics.unsw.edu.au
 ||analytics.us-1.gladly.chat^
 ||analytics.us-east-1.greenorbitcloud.com^
 ||analytics.us-east-2.taggstar.com^
-||analytics.us.adjust.com^
 ||analytics.us.algolia.com^
 ||analytics.us.archive.org^
 ||analytics.us.launchpad6.com^
@@ -50794,8 +50787,6 @@ app.112.2o7.net
 ||app.aaas-science.org^
 ||app.activetrail.com^
 ||app.adjust.cn^
-||app.adjust.com^
-||app.adjust.io^
 ||app.adjust.net.in^
 ||app.adjust.world^
 app.adsbrook.com
@@ -50926,7 +50917,6 @@ app.datatrics.com
 ||app.epicwebs.in^
 ||app.erpflex.com.br^
 ||app.etsumartincenter.org^
-||app.eu.adjust.com^
 ||app.events.ticketswest.com^
 ||app.eventsinfo.semo.edu^
 ||app.ezmarketz.com^
@@ -51346,7 +51336,6 @@ app.super-links.net
 ||app.ticketstaronline.com^
 ||app.tomelife.com^
 ||app.tommiesports.com^
-||app.tr.adjust.com^
 ||app.travellead.pl^
 ||app.treasurymanagement.53.com^
 ||app.tribeathletics.com^
@@ -51374,7 +51363,6 @@ app.super-links.net
 ||app.unlvrebels.com^
 ||app.update.lenovo.com^
 ||app.upviral.com^
-||app.us.adjust.com^
 ||app.usajaguars.com^
 ||app.usctrojans.com^
 ||app.usdtoreros.com^
@@ -275503,7 +275491,6 @@ s212.ucoz.net
 ||s2glduwz1.com^
 ||s2plb194m.com^
 ||s2qj7fdl5v.data.adobedc.net^
-||s2s.adjust.com^
 ||s2s.aniview.com^
 ||s2s.appsflyer.com^
 ||s2s.happy-size.de^
@@ -340963,7 +340950,6 @@ ulgaoddlugu.pl
 ||ulhwerbvmskri.space^
 ||uli4i9.fcfe268pqzlqgxl99.cyou^
 ||ulibodymnqip.com^
-||ulink.adjust.com^
 ||ulink.cc^
 ||ulive.com.ssl.d1.sc.omtrdc.net^
 ||ulixes.pl^
@@ -350111,7 +350097,6 @@ vietnamdiscovery.fr
 ||vieuxshack.com^
 ||view-api.fikfap.com^
 ||view-doc.thaiengine.com^
-||view.adjust.com^
 ||view.americanbuildings.com^
 ||view.ansons.de.greylabeldelivery.com^
 view.atdmt.com
