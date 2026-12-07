@@ -1,4 +1,4 @@
-# pihole-filter / dyndns / Stand 2026-12-05 / 1945 Eintraege (1945 Wildcard, 0 exakt)
+# pihole-filter / dyndns / Stand 2026-12-07 / 1908 Eintraege (1908 Wildcard, 0 exakt)
 # Quelle: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/dyndns-onlydomains.txt (GPL-3.0)
 # Basis von HaGeZi, angepasst von ConstableW
 # Lizenz: GPL-3.0, siehe LICENSE und NOTICE.md im Repository
@@ -10,7 +10,6 @@
 ||0x.no^
 ||100mountain.com^
 ||10dv.com^
-||10x.es^
 ||120v.ac^
 ||123ddns.com^
 ||1337.cx^
@@ -46,7 +45,6 @@
 ||4040.idv.tw^
 ||416nvr.com^
 ||4dq.com^
-||4irc.com^
 ||4khdcamera.com^
 ||4mydomain.com^
 ||4nmn.com^
@@ -129,10 +127,8 @@
 ||astraltech.org^
 ||asuscomm.com^
 ||at-band-camp.net^
-||atd.hk^
 ||ath.cx^
 ||atholdinginc.com^
-||atlantatruckdrivingschool.us^
 ||auraria.org^
 ||authorizeddns.net^
 ||authorizeddns.org^
@@ -140,7 +136,6 @@
 ||autumnhillsapts.com^
 ||avandns.com^
 ||avrupa-atakoy.com^
-||avrupa-koru.com^
 ||avrupaatakoy.com^
 ||awiki.org^
 ||ax.lt^
@@ -178,7 +173,6 @@
 ||blogdns.net^
 ||blogdns.org^
 ||blogsite.org^
-||blogsite.xyz^
 ||blogsyte.com^
 ||bloodforthebloodgod.com^
 ||bloom.us^
@@ -270,13 +264,11 @@
 ||compuinter.com^
 ||computersforpeace.net^
 ||compy.ca^
-||comsui.com^
 ||comxa.com^
 ||con-ip.com^
 ||conditsis.com^
 ||contepsa.com^
 ||coolpage.biz^
-||coplien.org^
 ||corbina.ru^
 ||coreytech.com^
 ||couchpotatofries.org^
@@ -416,7 +408,6 @@
 ||dnsrd.com^
 ||dnsup.net^
 ||dnsupdate.info^
-||dnyp.com^
 ||dob.jp^
 ||does-it.net^
 ||doesntexist.com^
@@ -438,7 +429,6 @@
 ||drayddns.com^
 ||draydns.de^
 ||dream.org.il^
-||dropfiles.net^
 ||drunkensailor.org^
 ||dsmtp.com^
 ||dtdns.com^
@@ -453,6 +443,7 @@
 ||duia.ro^
 ||duia.us^
 ||duiadns.net^
+||dumb1.com^
 ||dvr-ddns.com^
 ||dvrcam.info^
 ||dvrdns.org^
@@ -591,7 +582,6 @@
 ||epac.to^
 ||epicgamer.org^
 ||epicmilk.com^
-||eptechguys.com^
 ||esmtp.biz^
 ||essentialventure.com^
 ||essexregional.org^
@@ -647,7 +637,6 @@
 ||flashserv.net^
 ||flat4free.com^
 ||flazzard.com^
-||fleetmanagement.biz^
 ||flexiblegeeks.com^
 ||flick2.me^
 ||flick2.net^
@@ -671,7 +660,6 @@
 ||fpr.net^
 ||fragmentary.info^
 ||free-ddns.com^
-||freebookspot.es^
 ||freeddns.com^
 ||freeddns.org^
 ||freeddns.uk^
@@ -780,7 +768,6 @@
 ||gotdns.org^
 ||gotgeeks.com^
 ||govt.hu^
-||gr8domain.biz^
 ||gr8name.biz^
 ||grandmasgossip.com^
 ||green-heroes.com^
@@ -800,7 +787,6 @@
 ||gw.lt^
 ||gw1.org^
 ||h-o-s-t.name^
-||h0stname.net^
 ||h1x.com^
 ||h4ck.me^
 ||h4g3z1-dyndns.web.app^
@@ -810,7 +796,6 @@
 ||ham.gd^
 ||hamshack.info^
 ||happyforever.com^
-||hatenboer.org^
 ||hbmc.net^
 ||health-carereform.com^
 ||her.name^
@@ -876,13 +861,11 @@
 ||humboldtoils.com^
 ||humorvisite.eu^
 ||hunnur.com^
-||hyperhost.icu^
 ||iamallama.com^
 ||iask.in^
 ||ics.tw^
 ||id.web.id^
 ||ideasciviles.com^
-||idigo.org^
 ||idleplay.net^
 ||iego.cn^
 ||iego.com.cn^
@@ -935,7 +918,6 @@
 ||iptime.org^
 ||ipv64.de^
 ||ipv64.net^
-||irc-chat.org^
 ||is-a-anarchist.com^
 ||is-a-blogger.com^
 ||is-a-bookkeeper.com^
@@ -1050,9 +1032,7 @@
 ||joe.dj^
 ||jomblo.asia^
 ||jonward.com^
-||joo3.com^
 ||jpe.gs^
-||jpn.ph^
 ||jump2me.com^
 ||jumpingcrab.com^
 ||jundy.org^
@@ -1089,7 +1069,6 @@
 ||kompaniet.nu^
 ||kozow.com^
 ||ksk-saratov.ru^
-||kvrddns.com^
 ||kyrgyzstan.kg^
 ||l5.ca^
 ||labradapr.com^
@@ -1246,7 +1225,6 @@
 ||myftp.info^
 ||myftp.org^
 ||myhome-server.de^
-||myhome.cx^
 ||myhouse.tv^
 ||myip.org^
 ||myiphost.com^
@@ -1354,7 +1332,6 @@
 ||now-dns.com^
 ||now-dns.net^
 ||now-dns.org^
-||now.im^
 ||nowddns.com^
 ||ns01.biz^
 ||ns01.info^
@@ -1394,7 +1371,6 @@
 ||onthewifi.com^
 ||ooguy.com^
 ||opik.net^
-||opior.com^
 ||oray.com^
 ||oray.com.cn^
 ||oray.in^
@@ -1433,7 +1409,6 @@
 ||pce-cihazlari.com.tr^
 ||pchelp-24.com^
 ||pciqub.org^
-||pdns.cz^
 ||peachyweb.com^
 ||peanutbox.com^
 ||pedie.info^
@@ -1456,7 +1431,6 @@
 ||pihpc.net^
 ||pihq.net^
 ||pii.at^
-||piii.net^
 ||piroge.com^
 ||pishell.com^
 ||pishell.net^
@@ -1495,7 +1469,6 @@
 ||ptchat.net^
 ||publicvm.com^
 ||pudim.info^
-||punked.us^
 ||qc.to^
 ||qhigh.com^
 ||qicp.net^
@@ -1521,7 +1494,6 @@
 ||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
-||reijn.org^
 ||remoteaccess.me^
 ||remotecam.nu^
 ||remotewire.net^
@@ -1530,7 +1502,6 @@
 ||ro.lt^
 ||robinhud.com^
 ||robot-armies.com^
-||rockingwranchinc.com^
 ||ron.si^
 ||root.sx^
 ||root64.de^
@@ -1579,7 +1550,6 @@
 ||seo.id.lv^
 ||sequoiapartners.com^
 ||serendipityshores.com^
-||serprise.com^
 ||servebbs.com^
 ||servebbs.net^
 ||servebbs.org^
@@ -1709,7 +1679,6 @@
 ||sysadminetworks.com^
 ||system-ns.com^
 ||system-ns.net^
-||systes.net^
 ||sytes.net^
 ||t28.net^
 ||tallison.com^
@@ -1727,20 +1696,17 @@
 ||tempors.com^
 ||texasdollies.com^
 ||tftpd.net^
-||tgssys.com^
 ||thaieasydns.com^
 ||thatip.com^
 ||thddns.net^
 ||the-button.com^
 ||theblacklist.org^
 ||thehomeserver.net^
-||themcmillans.org^
 ||thenest.org^
 ||thenme.net^
 ||theoceanforest.com^
 ||thesemmels.com^
 ||theworkpc.com^
-||thingsnewandused.com^
 ||thruhere.net^
 ||ticp.net^
 ||ticp.vip^
@@ -1777,7 +1743,6 @@
 ||ucvradio.cl^
 ||udp64.de^
 ||ufcfan.org^
-||ufodns.com^
 ||ugo.si^
 ||uicp.cn^
 ||uicp.fun^
@@ -1792,7 +1757,6 @@
 ||uni.cx^
 ||unibutton.com^
 ||unitedhardwood.com^
-||universalonline.com^
 ||unusualperson.com^
 ||updatecache.net^
 ||upperrealm.com^
@@ -1884,7 +1848,6 @@
 ||winkel.com.ar^
 ||winnity.ro^
 ||with.mirkforce.de^
-||wmhelp.com^
 ||wolmerica.com^
 ||womenclothingtoday.com^
 ||work.gd^
@@ -1895,6 +1858,7 @@
 ||ww4.us^
 ||www1.biz^
 ||wwwhost.biz^
+||wwwhost.us^
 ||x1dns.com^
 ||x24hr.com^
 ||x443.pw^
@@ -1915,7 +1879,6 @@
 ||ydns.io^
 ||ygto.com^
 ||yi.org^
-||yiannamarie.com^
 ||yicp.fun^
 ||yiff.fi^
 ||yn.lt^

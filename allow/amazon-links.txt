@@ -1,0 +1,7 @@
+# pihole-filter / allow / amazon-links / Stand 2026-12-07 / 4 Domains
+# Freigaben gegen Fehlblockaden (Allowlist, exakte Domains). Zusammengestellt von ConstableW
+# Lizenz: GPL-3.0, siehe LICENSE und NOTICE.md im Repository
+aax-eu.amazon-adsystem.com
+aax-eu.amazon.de
+c.amazon-adsystem.com
+sponsored-ads.amazon.de
